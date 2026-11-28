@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "EMOM 16 Lower Body",
+      "prepare": 10,
+      "work": 40,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 20,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Reverse lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Butt kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jumping lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Reverse lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Butt kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jumping lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Reverse lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Butt kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jumping lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Reverse lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Butt kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jumping lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

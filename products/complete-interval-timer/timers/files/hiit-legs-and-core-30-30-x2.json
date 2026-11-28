@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "HIIT Legs and Core 30/30 x2",
+      "prepare": 10,
+      "work": 30,
+      "restBetweenRepeats": 30,
+      "restBetweenSegments": 30,
+      "switchDuration": 3,
+      "defaultSetCount": 2,
+      "segments": [
+        {
+          "name": "Donkey kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Spiderman plank",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Fire hydrants",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Leg raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Good mornings",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Plank",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

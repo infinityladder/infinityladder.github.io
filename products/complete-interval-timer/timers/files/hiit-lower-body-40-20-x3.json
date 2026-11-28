@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "HIIT Lower Body 40/20 x3",
+      "prepare": 10,
+      "work": 40,
+      "restBetweenRepeats": 20,
+      "restBetweenSegments": 20,
+      "switchDuration": 3,
+      "defaultSetCount": 3,
+      "segments": [
+        {
+          "name": "Wall sit",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jump squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Mountain climbers",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Donkey kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Single-leg glute bridge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Step jacks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Sumo squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Calf raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

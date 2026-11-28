@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Tabata No-Jump Apartment x8",
+      "prepare": 10,
+      "work": 20,
+      "restBetweenRepeats": 10,
+      "restBetweenSegments": 60,
+      "switchDuration": 5,
+      "defaultSetCount": 8,
+      "segments": [
+        {
+          "name": "Sumo squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Superman pulls",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Spiderman plank",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Inchworms",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Good mornings",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Reverse snow angels",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Crunches",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squat thrusts",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Kettlebell Full Body Sets (Advanced)",
+      "prepare": 10,
+      "work": 45,
+      "restBetweenRepeats": 15,
+      "restBetweenSegments": 45,
+      "switchDuration": 5,
+      "defaultSetCount": 4,
+      "segments": [
+        {
+          "name": "Kettlebell snatch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell lateral lunge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell press",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell suitcase carry",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Turkish get-up",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Kettlebell deadlift",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Spin Class 45",
+      "prepare": 10,
+      "work": 180,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Warm-up",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 420,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Tempo",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 300,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Seated climb",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 240,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Standing climb",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Recovery",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 120,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Sprint",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 30,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Recovery",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 60,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Sprint",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 30,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Recovery",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 60,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Seated climb",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 240,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Standing climb",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Recovery",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 120,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Jumps",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Sprint",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 45,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Cool-down",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 420,
+          "customWorkDurationUnit": "minutes"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

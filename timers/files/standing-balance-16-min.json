@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Standing Balance 16 min",
+      "prepare": 10,
+      "work": 40,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 20,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Single-leg stand left",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Single-leg stand right",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Heel-to-toe walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Side leg raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Back leg raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Heel raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Toe raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Clock reach",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Single-leg stand left",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Single-leg stand right",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Heel-to-toe walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Side leg raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Back leg raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Heel raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Toe raises",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Clock reach",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

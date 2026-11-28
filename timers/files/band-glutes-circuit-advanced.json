@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Band Glutes Circuit (Advanced)",
+      "prepare": 10,
+      "work": 45,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 15,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Band deadlift",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band clamshell",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band monster walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band lateral walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band good morning",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band kickback",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band glute bridge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band deadlift",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band clamshell",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band monster walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band lateral walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band good morning",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band kickback",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band glute bridge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band deadlift",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band clamshell",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band monster walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band lateral walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band good morning",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band kickback",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band glute bridge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band deadlift",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band clamshell",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band monster walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band lateral walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band good morning",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band kickback",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Band glute bridge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

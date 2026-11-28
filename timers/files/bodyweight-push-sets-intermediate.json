@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Bodyweight Push Sets (Intermediate)",
+      "prepare": 10,
+      "work": 40,
+      "restBetweenRepeats": 20,
+      "restBetweenSegments": 45,
+      "switchDuration": 5,
+      "defaultSetCount": 3,
+      "segments": [
+        {
+          "name": "Shoulder taps",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Superman pulls",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Diamond push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Knee push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Pike push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

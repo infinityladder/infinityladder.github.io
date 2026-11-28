@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "HIIT Full Body 40/20 x2",
+      "prepare": 10,
+      "work": 40,
+      "restBetweenRepeats": 20,
+      "restBetweenSegments": 20,
+      "switchDuration": 5,
+      "defaultSetCount": 2,
+      "segments": [
+        {
+          "name": "Jumping lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Superman pulls",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Scissor kicks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Star jumps",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Bear crawl",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Plank up-downs",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "V-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

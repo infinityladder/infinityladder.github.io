@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Dumbbell Supersets (Beginner)",
+      "prepare": 10,
+      "work": 60,
+      "restBetweenRepeats": 60,
+      "restBetweenSegments": 90,
+      "switchDuration": 10,
+      "defaultSetCount": 2,
+      "segments": [
+        {
+          "name": "Dumbbell lateral lunge then Dumbbell hip thrust",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell sumo squat then Weighted sit-up",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Hammer curl then Alternating snatch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

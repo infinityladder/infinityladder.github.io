@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Posture Routine 12 min",
+      "prepare": 10,
+      "work": 30,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 30,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Chin tucks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Shoulder blade squeezes",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Wall angels",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Doorway chest stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Bird dogs",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Glute bridges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Chin tucks",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Shoulder blade squeezes",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Wall angels",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Doorway chest stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Bird dogs",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Glute bridges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

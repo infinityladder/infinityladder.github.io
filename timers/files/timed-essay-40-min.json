@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Timed Essay 40 min",
+      "prepare": 5,
+      "work": 300,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Plan",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Write",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 2100,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Proofread",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

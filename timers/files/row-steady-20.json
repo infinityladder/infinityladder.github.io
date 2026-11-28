@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Row Steady 20",
+      "prepare": 10,
+      "work": 1200,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Steady row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

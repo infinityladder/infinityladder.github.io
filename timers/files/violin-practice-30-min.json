@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Violin Practice 30 min",
+      "prepare": 5,
+      "work": 300,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Open strings and bowing",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Scales",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 420,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Etude",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 480,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Repertoire",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 600,
+          "customWorkDurationUnit": "minutes"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

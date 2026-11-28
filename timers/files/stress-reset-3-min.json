@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Stress Reset 3 min",
+      "prepare": 10,
+      "work": 30,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Stop and breathe out slowly",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Name what you feel",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 60,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Slow breathing",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 60,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Choose your next step",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

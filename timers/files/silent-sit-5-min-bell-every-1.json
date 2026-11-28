@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Silent Sit 5 min, Bell Every 1",
+      "prepare": 10,
+      "work": 60,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 5,
+      "segments": [
+        {
+          "name": "Sit",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": false,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

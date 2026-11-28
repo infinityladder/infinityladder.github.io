@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Fartlek Mix 26 min",
+      "prepare": 10,
+      "work": 60,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 300,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Fast",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 120,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Fast",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 90,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 120,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Fast",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 30,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Fast",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 120,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 180,
+          "customWorkDurationUnit": "minutes"
+        },
+        {
+          "name": "Fast",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 45,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 90,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Fast",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Easy",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 300,
+          "customWorkDurationUnit": "minutes"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Deep Work 90/20",
+      "prepare": 5,
+      "work": 5400,
+      "restBetweenRepeats": 1200,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 2,
+      "segments": [
+        {
+          "name": "Deep work",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "minutes",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

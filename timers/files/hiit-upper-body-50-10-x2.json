@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "HIIT Upper Body 50/10 x2",
+      "prepare": 10,
+      "work": 50,
+      "restBetweenRepeats": 10,
+      "restBetweenSegments": 10,
+      "switchDuration": 5,
+      "defaultSetCount": 2,
+      "segments": [
+        {
+          "name": "Arm circles",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Pike push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Dead bugs",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Incline push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Chair dips",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Toe touches",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Knee push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Diamond push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

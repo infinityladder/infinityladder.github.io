@@ -1,0 +1,260 @@
+/* Free timer library (/timers/). Builds on style.css: .card, .button, .hero. */
+
+.tl-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.tl-how {
+  margin-bottom: 28px;
+}
+
+.tl-how h2 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.tl-how ol {
+  padding-left: 1.3em;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.tl-search input {
+  width: 100%;
+  font: inherit;
+  font-size: 1.05rem;
+  padding: 14px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+}
+
+.tl-search input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tl-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tl-quick a {
+  font-size: 0.88rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+
+.tl-quick a:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.tl-cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 10px;
+  margin: 20px 0 16px;
+}
+
+.tl-cat {
+  font: inherit;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.tl-cat:hover {
+  border-color: var(--accent);
+}
+
+.tl-cat[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.tl-cat strong {
+  display: block;
+  font-size: 0.98rem;
+}
+
+.tl-cat span {
+  font-size: 0.82rem;
+  opacity: 0.75;
+}
+
+.tl-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: flex-end;
+  margin-bottom: 14px;
+}
+
+.tl-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.tl-filters select {
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  min-width: 150px;
+}
+
+.tl-reset {
+  font: inherit;
+  font-size: 0.9rem;
+  background: none;
+  border: none;
+  color: var(--accent-strong);
+  cursor: pointer;
+  padding: 8px 4px;
+  text-decoration: underline;
+}
+
+.tl-count {
+  color: var(--muted);
+  margin: 6px 0 14px;
+}
+
+.tl-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.tl-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px;
+}
+
+.tl-card-cat {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+.tl-card h3 {
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.tl-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tl-meta span {
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.tl-card p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.tl-card details summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--accent-strong);
+}
+
+.tl-card details ul {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.tl-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.tl-actions .button {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+}
+
+.tl-actions button.button {
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+}
+
+.tl-more-wrap {
+  text-align: center;
+  margin: 24px 0;
+}
+
+.tl-more-wrap button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+.tl-note {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-top: 28px;
+  max-width: 760px;
+}
+
+@media (max-width: 720px) {
+  .tl-results {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-cats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tl-filters select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .tl-filters label {
+    flex: 1 1 45%;
+  }
+}

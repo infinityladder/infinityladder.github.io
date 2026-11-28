@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Bodyweight Strength Endurance Sets (Intermediate)",
+      "prepare": 10,
+      "work": 40,
+      "restBetweenRepeats": 20,
+      "restBetweenSegments": 45,
+      "switchDuration": 5,
+      "defaultSetCount": 3,
+      "segments": [
+        {
+          "name": "Squat pulses",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Reverse snow angels",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Squat thrusts",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jump squats",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Diamond push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Burpees",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

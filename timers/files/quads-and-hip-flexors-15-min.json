@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Quads and Hip Flexors 15 min",
+      "prepare": 10,
+      "work": 90,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 5,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Standing quad stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Couch stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Low lunge hip flexor",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Side-lying quad stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Reclined hero or bridge hold",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 45,
+          "customWorkDurationUnit": "seconds"
+        },
+        {
+          "name": "Standing quad stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Couch stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Low lunge hip flexor",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Side-lying quad stretch",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Reclined hero or bridge hold",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 45,
+          "customWorkDurationUnit": "seconds"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

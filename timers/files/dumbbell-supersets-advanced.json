@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Dumbbell Supersets (Advanced)",
+      "prepare": 10,
+      "work": 90,
+      "restBetweenRepeats": 45,
+      "restBetweenSegments": 90,
+      "switchDuration": 10,
+      "defaultSetCount": 4,
+      "segments": [
+        {
+          "name": "Alternating snatch then Dumbbell calf raise",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell floor press then Dumbbell chest fly",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell sumo squat then Upright row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell shrugs then Bent-over row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

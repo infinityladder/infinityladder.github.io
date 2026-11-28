@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Band Glutes Sets (Advanced)",
+      "prepare": 10,
+      "work": 45,
+      "restBetweenRepeats": 15,
+      "restBetweenSegments": 45,
+      "switchDuration": 5,
+      "defaultSetCount": 4,
+      "segments": [
+        {
+          "name": "Band deadlift",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band lateral walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band monster walk",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band squat",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band glute bridge",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band good morning",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Band kickback",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": true
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": true
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Tabata Total Burn x4",
+      "prepare": 10,
+      "work": 20,
+      "restBetweenRepeats": 10,
+      "restBetweenSegments": 60,
+      "switchDuration": 5,
+      "defaultSetCount": 8,
+      "segments": [
+        {
+          "name": "Inchworms",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Star jumps",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Jumping lunges",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Incline push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

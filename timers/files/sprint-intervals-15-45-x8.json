@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Sprint Intervals 15/45 x8",
+      "prepare": 10,
+      "work": 600,
+      "restBetweenRepeats": 45,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Easy jog warm-up",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Sprint",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 15,
+          "customWorkDurationUnit": "seconds",
+          "customSetCount": 8
+        },
+        {
+          "name": "Easy jog cool-down",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 300,
+          "customWorkDurationUnit": "minutes"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

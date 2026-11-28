@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "HIIT Upper Body 20/40 x2",
+      "prepare": 10,
+      "work": 20,
+      "restBetweenRepeats": 40,
+      "restBetweenSegments": 40,
+      "switchDuration": 5,
+      "defaultSetCount": 2,
+      "segments": [
+        {
+          "name": "Shoulder taps",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Diamond push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Heel touches",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Arm circles",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Incline push-ups",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Dead bugs",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

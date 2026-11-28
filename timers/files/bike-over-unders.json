@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Bike Over-Unders",
+      "prepare": 10,
+      "work": 600,
+      "restBetweenRepeats": 0,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Warm-up spin",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Over threshold",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 60,
+          "customWorkDurationUnit": "seconds",
+          "customSetCount": 6
+        },
+        {
+          "name": "Under threshold",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 120,
+          "customWorkDurationUnit": "minutes",
+          "customSetCount": 6
+        },
+        {
+          "name": "Cool-down spin",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 300,
+          "customWorkDurationUnit": "minutes"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

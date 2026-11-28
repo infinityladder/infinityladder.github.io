@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Bike 30/30 x10",
+      "prepare": 10,
+      "work": 600,
+      "restBetweenRepeats": 30,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Warm-up spin",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Hard",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 9",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 10",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 30,
+          "customWorkDurationUnit": "seconds",
+          "customSetCount": 10
+        },
+        {
+          "name": "Cool-down spin",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 300,
+          "customWorkDurationUnit": "minutes"
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

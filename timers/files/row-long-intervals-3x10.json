@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Row Long Intervals 3x10",
+      "prepare": 10,
+      "work": 300,
+      "restBetweenRepeats": 180,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 1,
+      "segments": [
+        {
+          "name": "Easy row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        },
+        {
+          "name": "Strong row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ],
+          "customWorkDuration": 600,
+          "customWorkDurationUnit": "minutes",
+          "customSetCount": 3
+        },
+        {
+          "name": "Easy row",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "minutes",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

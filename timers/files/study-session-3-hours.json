@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Study Session 3 Hours",
+      "prepare": 5,
+      "work": 2700,
+      "restBetweenRepeats": 900,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 3,
+      "segments": [
+        {
+          "name": "Study",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "minutes",
+      "restBetweenRepeatsUnit": "minutes",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

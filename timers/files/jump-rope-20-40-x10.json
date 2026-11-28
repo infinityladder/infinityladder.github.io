@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Jump Rope 20/40 x10",
+      "prepare": 10,
+      "work": 20,
+      "restBetweenRepeats": 40,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 10,
+      "segments": [
+        {
+          "name": "Jump rope",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 9",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 10",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

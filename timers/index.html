@@ -1,0 +1,98 @@
+---
+layout: default
+title: Free Timer Library
+description: Over 1,000 free interval timers for HIIT, Tabata, dumbbell and bodyweight strength, running, boxing, yoga, stretching, meditation and study. Download and import into Complete Interval Timer.
+permalink: /timers/
+---
+<link rel="stylesheet" href="{{ '/timers/timers.css' | relative_url }}">
+<div class="container timer-library" data-index="{{ '/timers/library.json' | relative_url }}" data-files="{{ '/timers/files/' | relative_url }}">
+  <section class="hero compact-hero">
+    <p class="eyebrow">Complete Interval Timer</p>
+    <h1>Free timer library</h1>
+    <p class="lead">
+      Over 1,000 ready-made timers for workouts, yoga, breathing and study. Find one, download it,
+      and import it into the app. Free, no account.
+    </p>
+    <div class="store-actions">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.malingaperera.interval_timer" target="_blank" rel="noopener">
+        <img src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
+      </a>
+      <a class="button ghost" href="{{ '/products/complete-interval-timer/' | relative_url }}">About the app -></a>
+    </div>
+  </section>
+
+  <section class="tl-how card">
+    <h2>How to use a timer from here</h2>
+    <ol>
+      <li><strong>Download</strong> the file, then in the app open <em>Settings → Import Timers</em> and pick it.</li>
+      <li>Or tap <strong>Copy</strong>, then in the app tap <em>New → Paste timer</em>.</li>
+      <li>Every timer can be changed after you import it: names, times, sets, all of it.</li>
+    </ol>
+  </section>
+
+  <section class="tl-browse">
+    <label class="tl-search">
+      <span class="tl-visually-hidden">Search timers</span>
+      <input id="tl-q" type="search" placeholder="Search: tabata, dumbbell arms, yoga for runners, pomodoro…" autocomplete="off">
+    </label>
+
+    <nav class="tl-quick" aria-label="Popular searches">
+      <a href="?equip=Dumbbells">Dumbbells only</a>
+      <a href="?equip=None">No equipment</a>
+      <a href="?len=0-10">10 minutes or less</a>
+      <a href="?level=Beginner">Beginner</a>
+      <a href="?q=tabata">Tabata</a>
+      <a href="?q=pomodoro">Pomodoro</a>
+      <a href="?cat=yoga&amp;len=0-10">Quick yoga</a>
+      <a href="?q=run%2Fwalk">Run/walk plan</a>
+    </nav>
+
+    <div id="tl-cats" class="tl-cats" role="group" aria-label="Categories"></div>
+
+    <div class="tl-filters">
+      <label>Level
+        <select id="tl-level">
+          <option value="">Any level</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+          <option>All levels</option>
+        </select>
+      </label>
+      <label>Equipment
+        <select id="tl-equip"><option value="">Any equipment</option></select>
+      </label>
+      <label>Length
+        <select id="tl-len">
+          <option value="">Any length</option>
+          <option value="0-10">10 min or less</option>
+          <option value="10-20">10–20 min</option>
+          <option value="20-30">20–30 min</option>
+          <option value="30-60">30–60 min</option>
+          <option value="60-9999">Over an hour</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="tl-sort">
+          <option value="">Recommended</option>
+          <option value="short">Shortest first</option>
+          <option value="long">Longest first</option>
+          <option value="az">A–Z</option>
+        </select>
+      </label>
+      <button id="tl-reset" class="tl-reset" type="button">Clear all</button>
+    </div>
+
+    <p id="tl-count" class="tl-count" aria-live="polite">Loading timers…</p>
+    <div id="tl-results" class="tl-results"></div>
+    <div class="tl-more-wrap"><button id="tl-more" class="button" type="button" hidden>Show more</button></div>
+    <noscript><p>The library needs JavaScript to search. The full list is at <a href="{{ '/timers/library.json' | relative_url }}">library.json</a>.</p></noscript>
+  </section>
+
+  <p class="tl-note">
+    Exercise at your own pace and stop if anything hurts. If you have a health condition, are pregnant or are
+    returning from injury, check with a doctor or physiotherapist first. These timers are general guidance, not
+    medical advice.
+  </p>
+</div>
+<script src="{{ '/timers/timers.js' | relative_url }}" defer></script>

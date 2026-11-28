@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Kettlebell Swing Intervals 15 min",
+      "prepare": 10,
+      "work": 30,
+      "restBetweenRepeats": 30,
+      "restBetweenSegments": 0,
+      "switchDuration": 5,
+      "defaultSetCount": 15,
+      "segments": [
+        {
+          "name": "Kettlebell swing",
+          "hasSwitch": false,
+          "sets": [
+            {
+              "name": "Set 1",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 2",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 3",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 4",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 5",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 6",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 7",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 8",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 9",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 10",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 11",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 12",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 13",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 14",
+              "hasSwitch": false
+            },
+            {
+              "name": "Set 15",
+              "hasSwitch": false
+            }
+          ]
+        }
+      ],
+      "isFavorite": false,
+      "enableVoiceAnnouncements": true,
+      "enableBeeps": true,
+      "prepareUnit": "seconds",
+      "workUnit": "seconds",
+      "restBetweenRepeatsUnit": "seconds",
+      "restBetweenSegmentsUnit": "seconds"
+    }
+  ]
+}

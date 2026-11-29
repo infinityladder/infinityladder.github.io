@@ -63,7 +63,14 @@
     if (state.sort === "short") list.sort(function (a, b) { return a.minutes - b.minutes; });
     else if (state.sort === "long") list.sort(function (a, b) { return b.minutes - a.minutes; });
     else if (state.sort === "az") list.sort(function (a, b) { return a.name.localeCompare(b.name); });
-    else list.sort(function (a, b) { return (b.inApp - a.inApp) || 0; });
+    else {
+      // Timers named for the search first, then the ones also in the app.
+      var named = function (t) {
+        var n = t.name.toLowerCase();
+        return words.length && words.every(function (w) { return n.indexOf(w) >= 0; }) ? 1 : 0;
+      };
+      list.sort(function (a, b) { return (named(b) - named(a)) || (b.inApp - a.inApp) || 0; });
+    }
     return list;
   }
 

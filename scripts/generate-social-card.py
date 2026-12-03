@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-LOGO = ROOT / "images/site/favicon.png"  # square, transparent 512x512 mark
+LOGO = ROOT / "images/site/favicon.png"  # 512x512 mark, written by generate-brand-assets.py
 SERIF = ROOT / "fonts/newsreader-latin.woff2"
 SANS = ROOT / "fonts/space-grotesk-latin.woff2"
 

@@ -1,16 +1,52 @@
 title: Infinity Ladder Technologies
-description: Software development and consulting for HRIS, analytics, and scalable systems.
+description: Sydney consulting firm for data, AI and HRIS, and the studio behind Complete Interval Timer, Glitchoku and other Android apps.
 tagline: Data, AI & HRIS Consulting
 url: https://www.infinityladdertechnologies.com
 baseurl: ""
+locale: en_AU
 permalink: /posts/:title/
 excerpt_separator: "<!--more-->"
+
+# jekyll-seo-tag: logo + social make it emit Organization (publisher) data;
+# author gives every BlogPosting an author.
+logo: /images/site/logo-square.png
+social:
+  name: Infinity Ladder Technologies
+  links:
+    - https://www.linkedin.com/company/infinity-ladder-technologies/
+author:
+  type: Organization
+  name: Infinity Ladder Technologies
+  url: https://www.infinityladdertechnologies.com/
+
+# Default share image for every page; a page's own `image:` front matter wins.
+# (A plain string, not a hash: defaults are deep-merged, so width/height here
+# would leak into pages that set their own image.)
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/site/social-card.png
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
-  - jekyll-paginate-v2
+
 # Jekyll skips dot-folders. .well-known/assetlinks.json is how Android verifies that Glitchoku
 # may open www.infinityladdertechnologies.com/g/ challenge links.
 include:
   - .well-known
+
+# Setting exclude replaces Jekyll's built-in list, so the usual entries are repeated here.
+exclude:
+  - DEPLOYMENT_NOTES.txt
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/
+  - .jekyll-cache/
+  - .jekyll-temp/
+  - node_modules/
+  - .sass-cache/

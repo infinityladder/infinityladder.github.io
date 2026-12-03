@@ -7,11 +7,36 @@ image:
   path: /images/products/bilby/bilby-app-icon-512.png
   alt: Bilby app icon
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Bilby",
+  "url": "{{ page.url | absolute_url }}",
+  "description": {{ page.description | jsonify }},
+  "operatingSystem": "Android",
+  "applicationCategory": "LifestyleApplication",
+  "image": "{{ '/images/products/bilby/bilby-app-icon-512.png' | absolute_url }}",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" },
+  "publisher": { "@type": "Organization", "name": "Infinity Ladder Technologies", "url": "{{ site.url }}" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 2, "name": "Products", "item": "{{ '/products/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 3, "name": "Bilby", "item": "{{ page.url | absolute_url }}" }
+  ]
+}
+</script>
 <div class="container">
   <section class="hero compact-hero">
-    <p class="eyebrow">Parenting App</p>
+    <nav class="eyebrow" aria-label="Breadcrumb"><a class="text-link" href="{{ '/' | relative_url }}">Home</a> / <a class="text-link" href="{{ '/products/' | relative_url }}">Products</a> / Bilby</nav>
     <div class="product-hero">
-      <img class="product-icon" src="{{ '/images/products/bilby/bilby-app-icon-512.png' | relative_url }}" alt="Bilby app icon">
+      <img class="product-icon" src="{{ '/images/products/bilby/bilby-app-icon-512.png' | relative_url }}" alt="Bilby app icon" width="512" height="512">
       <div>
         <h1>Bilby</h1>
         <p class="lead">

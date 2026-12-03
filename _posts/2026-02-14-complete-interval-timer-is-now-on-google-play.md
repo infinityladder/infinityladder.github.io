@@ -22,9 +22,9 @@ Complete Interval Timer (CITimer) is now live on Google Play. It is built for wo
 You can create unlimited presets with prepare, work, and rest intervals, plus optional mid-set switch cues for movements like left and right side work. Sessions include voice announcements, beep cues, favorites for one-tap starts, and import/export support using JSON.
 
 <div class="store-actions">
-  <img src="{{ '/images/posts/complete-interval-timer-launch/app-icon-512.png' | relative_url }}" alt="Complete Interval Timer app icon" style="width: 44px; height: 44px; border-radius: 10px; display: block;">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/app-icon-512.png' | relative_url }}" alt="Complete Interval Timer app icon" style="width: 44px; height: 44px; border-radius: 10px; display: block;">
   <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.malingaperera.interval_timer" target="_blank" rel="noopener">
-    <img src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
+    <img loading="lazy" decoding="async" src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
   </a>
 </div>
 
@@ -54,31 +54,31 @@ For full details, see the project changelog: `complete_interval_timer/CHANGELOG.
 
 <div class="product-gallery">
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-01.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 1">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-01.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 1">
     <figcaption>THE LAST TIMER YOU WILL NEED</figcaption>
   </figure>
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-02.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 2">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-02.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 2">
     <figcaption>CLEAR COUNTDOWN</figcaption>
   </figure>
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-03.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 3">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-03.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 3">
     <figcaption>EASY PRESET SETUP</figcaption>
   </figure>
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-04.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 4">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-04.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 4">
     <figcaption>TRACK PROGRESS AT A GLANCE</figcaption>
   </figure>
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-05.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 5">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-05.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 5">
     <figcaption>FLEXIBLE TIMER DESIGN</figcaption>
   </figure>
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-06.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 6">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-06.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 6">
     <figcaption>LIGHT OR DARK, YOUR CHOICE</figcaption>
   </figure>
   <figure class="card product-shot">
-    <img src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-07.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 7">
+    <img loading="lazy" decoding="async" src="{{ '/images/posts/complete-interval-timer-launch/complete-interval-timer-launch-07.jpeg' | relative_url }}" alt="Complete Interval Timer screenshot 7">
     <figcaption>VOICE CUES AND PRESET EXPORTS</figcaption>
   </figure>
 </div>

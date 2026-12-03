@@ -31,7 +31,7 @@ It is one of the ways to play [Glitchoku]({{ '/products/glitchoku/' | relative_u
 A run starts with five minutes on the clock and it never resets. There is no separate timer per move. If the clock reaches zero, the run is over.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-overclock/overclock-start.jpeg' | relative_url }}" alt="The start of an Overclock run on Medium in the dark theme. The header shows a score of 0, a streak of 0 and the T-minus clock at 4:50, already counting down, with three hearts for lives. The board below is the opening position.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-overclock/overclock-start.jpeg' | relative_url }}" alt="The start of an Overclock run on Medium in the dark theme. The header shows a score of 0, a streak of 0 and the T-minus clock at 4:50, already counting down, with three hearts for lives. The board below is the opening position.">
   <figcaption>The clock is running before your first digit.</figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ The point where you break even is 8 seconds a cell. Solve faster than that and t
 Because pace is measured over a rolling window of time, saving up answers you already know and entering them in one burst doesn't pay any extra. Steady solving does.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-overclock/overclock-buys-time.jpeg' | relative_url }}" alt="An Overclock run in the dark theme. The score box is lit and shows a +10s badge for the digit just placed. The streak is 5 and the clock reads 5:24, higher than it started.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-overclock/overclock-buys-time.jpeg' | relative_url }}" alt="An Overclock run in the dark theme. The score box is lit and shows a +10s badge for the digit just placed. The streak is 5 and the clock reads 5:24, higher than it started.">
   <figcaption>A quick, correct digit: +10 seconds.</figcaption>
 </figure>
 
@@ -53,12 +53,12 @@ Because pace is measured over a rolling window of time, saving up answers you al
 Completing a 3×3 box adds a lump of time on top. The first box you finish is worth 40 seconds, the next 35, and so on down by five. So there is a choice to make early in a run: finish boxes quickly for the big refills, or work wherever the logic is easiest.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-overclock/overclock-box-refill.jpeg' | relative_url }}" alt="An Overclock board in the dark theme at the moment a 3×3 box is completed. The finished box is highlighted and a +100 marker floats over it. The clock reads 6:12.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-overclock/overclock-box-refill.jpeg' | relative_url }}" alt="An Overclock board in the dark theme at the moment a 3×3 box is completed. The finished box is highlighted and a +100 marker floats over it. The clock reads 6:12.">
   <figcaption>A finished box: points, and a refill on the clock.</figcaption>
 </figure>
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-overclock/overclock-climbing.jpeg' | relative_url }}" alt="An Overclock run in the light theme, well past the halfway point. The score is 1396 with a +10s badge, the streak is 14 and the clock reads 7:48, well above the five minutes it started with.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-overclock/overclock-climbing.jpeg' | relative_url }}" alt="An Overclock run in the light theme, well past the halfway point. The score is 1396 with a +10s badge, the streak is 14 and the clock reads 7:48, well above the five minutes it started with.">
   <figcaption>Ahead of break-even, the clock climbs as you play.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Completing a 3×3 box adds a lump of time on top. The first box you finish is wo
 A wrong digit costs no points, but it costs a life and 20 seconds off the clock. You get three lives, and the third wrong digit ends the run. On Expert you get two.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-overclock/overclock-life-lost.jpeg' | relative_url }}" alt="An Overclock run in the light theme just after a wrong digit. A broken heart sits in the cell where the mistake was made, the streak has dropped to 0, and the lives row now shows two full hearts and one empty.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-overclock/overclock-life-lost.jpeg' | relative_url }}" alt="An Overclock run in the light theme just after a wrong digit. A broken heart sits in the cell where the mistake was made, the streak has dropped to 0, and the lives row now shows two full hearts and one empty.">
   <figcaption>A wrong digit costs a heart and 20 seconds.</figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ Both are then multiplied by how many hearts you kept: ×1.35 with all three, ×1
 The time bonus is usually the bigger part, so speed is what moves your score most. In the run below, 4,700 points came from the board and 20,500 from the time left, and keeping two hearts made the total 30,240.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-overclock/overclock-report.jpeg' | relative_url }}" alt="The end-of-run report for an Overclock run on Medium. A grid map shows the cells the player filled, with the closest call marked in orange. It reads New record, a time of 01:43, a streak of 30, one miss and a score of 30240. Below: board recovery 4700, time overflow bonus 20500, multiplier x1.20, total yield 30240. New game, Grid, Watch and Home buttons run along the bottom.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-overclock/overclock-report.jpeg' | relative_url }}" alt="The end-of-run report for an Overclock run on Medium. A grid map shows the cells the player filled, with the closest call marked in orange. It reads New record, a time of 01:43, a streak of 30, one miss and a score of 30240. Below: board recovery 4700, time overflow bonus 20500, multiplier x1.20, total yield 30240. New game, Grid, Watch and Home buttons run along the bottom.">
   <figcaption>The report: board, time left and hearts kept.</figcaption>
 </figure>
 
@@ -101,9 +101,9 @@ Overclock runs on all four Glitchoku difficulties: Easy, Medium, Hard and Expert
 If you want sudoku with something at stake, this is the mode for you.
 
 <div class="store-actions">
-  <img src="{{ '/images/products/glitchoku/glitchoku-app-icon-512.png' | relative_url }}" alt="Glitchoku app icon" style="width: 44px; height: 44px; border-radius: 10px; display: block;">
+  <img loading="lazy" decoding="async" src="{{ '/images/products/glitchoku/glitchoku-app-icon-512.png' | relative_url }}" alt="Glitchoku app icon" style="width: 44px; height: 44px; border-radius: 10px; display: block;">
   <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.glitchoku.app" target="_blank" rel="noopener">
-    <img src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
+    <img loading="lazy" decoding="async" src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
   </a>
 </div>
 

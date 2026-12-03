@@ -1,15 +1,16 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
   <div class="container nav-row">
     <a class="logo" href="{{ '/' | relative_url }}">
       <img class="logo-mark" src="{{ '/images/site/logo/logo.png' | relative_url }}" alt="{{ site.title }} logo">
       <span class="logo-wordmark">{{ site.title }}</span>
     </a>
-    <nav class="nav">
-      <a class="nav-link {% if page.url == '/' %}active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
-      <a class="nav-link {% if page.url contains '/services' %}active{% endif %}" href="{{ '/services/' | relative_url }}">Services</a>
-      <a class="nav-link {% if page.url contains '/products' %}active{% endif %}" href="{{ '/products/' | relative_url }}">Products</a>
-      <a class="nav-link {% if page.url contains '/about' %}active{% endif %}" href="{{ '/about/' | relative_url }}">About</a>
-      <a class="nav-link {% if page.layout == 'post' or page.url contains '/posts' %}active{% endif %}" href="{{ '/posts/' | relative_url }}">Posts</a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-link {% if page.url == '/' %}active{% endif %}" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a class="nav-link {% if page.url contains '/services' %}active{% endif %}" href="{{ '/services/' | relative_url }}"{% if page.url contains '/services' %} aria-current="page"{% endif %}>Services</a>
+      <a class="nav-link {% if page.url contains '/products' %}active{% endif %}" href="{{ '/products/' | relative_url }}"{% if page.url contains '/products' %} aria-current="page"{% endif %}>Products</a>
+      <a class="nav-link {% if page.url contains '/about' %}active{% endif %}" href="{{ '/about/' | relative_url }}"{% if page.url contains '/about' %} aria-current="page"{% endif %}>About</a>
+      <a class="nav-link {% if page.layout == 'post' or page.url contains '/posts' %}active{% endif %}" href="{{ '/posts/' | relative_url }}"{% if page.layout == 'post' or page.url contains '/posts' %} aria-current="page"{% endif %}>Posts</a>
     </nav>
   </div>
 </header>

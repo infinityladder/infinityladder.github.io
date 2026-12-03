@@ -7,11 +7,44 @@ image:
   path: /images/products/simple-body-log/simple-body-log-feature-graphic.jpeg
   alt: Simple Body Log feature graphic. Two phones show the body map, one with a male body in the dark theme and one with a female body in the light theme, beside the title Simple Body Log.
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Simple Body Log",
+  "url": "{{ page.url | absolute_url }}",
+  "description": {{ page.description | jsonify }},
+  "operatingSystem": "Android",
+  "applicationCategory": "HealthApplication",
+  "image": "{{ '/images/products/simple-body-log/simple-body-log-app-icon-512.png' | absolute_url }}",
+  "screenshot": [
+    "{{ '/images/products/simple-body-log/simple-body-log-01-home-dark.jpeg' | absolute_url }}",
+    "{{ '/images/products/simple-body-log/simple-body-log-02-ruler-light.jpeg' | absolute_url }}",
+    "{{ '/images/products/simple-body-log/simple-body-log-03-trend-dark.jpeg' | absolute_url }}",
+    "{{ '/images/products/simple-body-log/simple-body-log-04-goal-light.jpeg' | absolute_url }}",
+    "{{ '/images/products/simple-body-log/simple-body-log-05-health-dark.jpeg' | absolute_url }}",
+    "{{ '/images/products/simple-body-log/simple-body-log-07-female-light.jpeg' | absolute_url }}"
+  ],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" },
+  "publisher": { "@type": "Organization", "name": "Infinity Ladder Technologies", "url": "{{ site.url }}" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 2, "name": "Products", "item": "{{ '/products/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 3, "name": "Simple Body Log", "item": "{{ page.url | absolute_url }}" }
+  ]
+}
+</script>
 <div class="container">
   <section class="hero compact-hero">
-    <p class="eyebrow">Health &amp; Fitness App</p>
+    <nav class="eyebrow" aria-label="Breadcrumb"><a class="text-link" href="{{ '/' | relative_url }}">Home</a> / <a class="text-link" href="{{ '/products/' | relative_url }}">Products</a> / Simple Body Log</nav>
     <div class="product-hero">
-      <img class="product-icon" src="{{ '/images/products/simple-body-log/simple-body-log-app-icon-512.png' | relative_url }}" alt="Simple Body Log app icon">
+      <img class="product-icon" src="{{ '/images/products/simple-body-log/simple-body-log-app-icon-512.png' | relative_url }}" alt="Simple Body Log app icon" width="512" height="512">
       <div>
         <h1>Simple Body Log</h1>
         <p class="lead">
@@ -76,27 +109,27 @@ image:
     </div>
     <div class="product-gallery">
       <figure class="card product-shot">
-        <img src="{{ '/images/products/simple-body-log/simple-body-log-01-home-dark.jpeg' | relative_url }}" alt="Home screen in the dark theme: the latest weight above a male body map, with measurement cards for chest, biceps, waist, hips and thighs.">
+        <img loading="lazy" decoding="async" width="720" height="1606" src="{{ '/images/products/simple-body-log/simple-body-log-01-home-dark.jpeg' | relative_url }}" alt="Home screen in the dark theme: the latest weight above a male body map, with measurement cards for chest, biceps, waist, hips and thighs.">
         <figcaption>YOUR BODY, MEASURED</figcaption>
       </figure>
       <figure class="card product-shot">
-        <img src="{{ '/images/products/simple-body-log/simple-body-log-02-ruler-light.jpeg' | relative_url }}" alt="Recording a waist measurement in the light theme by sliding a ruler, with the waist highlighted on the body.">
+        <img loading="lazy" decoding="async" width="720" height="1606" src="{{ '/images/products/simple-body-log/simple-body-log-02-ruler-light.jpeg' | relative_url }}" alt="Recording a waist measurement in the light theme by sliding a ruler, with the waist highlighted on the body.">
         <figcaption>SLIDE THE RULER</figcaption>
       </figure>
       <figure class="card product-shot">
-        <img src="{{ '/images/products/simple-body-log/simple-body-log-03-trend-dark.jpeg' | relative_url }}" alt="Trend screen in the dark theme: a weight chart falling over twelve weeks towards a goal line, above the latest main weigh-in.">
+        <img loading="lazy" decoding="async" width="720" height="1606" src="{{ '/images/products/simple-body-log/simple-body-log-03-trend-dark.jpeg' | relative_url }}" alt="Trend screen in the dark theme: a weight chart falling over twelve weeks towards a goal line, above the latest main weigh-in.">
         <figcaption>WATCH THE TREND</figcaption>
       </figure>
       <figure class="card product-shot">
-        <img src="{{ '/images/products/simple-body-log/simple-body-log-04-goal-light.jpeg' | relative_url }}" alt="Trend screen in the light theme: the latest main weigh-in, then a 78 kg goal card, 66 percent complete, with kilos left, days left and the weekly rate.">
+        <img loading="lazy" decoding="async" width="720" height="1606" src="{{ '/images/products/simple-body-log/simple-body-log-04-goal-light.jpeg' | relative_url }}" alt="Trend screen in the light theme: the latest main weigh-in, then a 78 kg goal card, 66 percent complete, with kilos left, days left and the weekly rate.">
         <figcaption>SET A GOAL</figcaption>
       </figure>
       <figure class="card product-shot">
-        <img src="{{ '/images/products/simple-body-log/simple-body-log-05-health-dark.jpeg' | relative_url }}" alt="Health screen in the dark theme with BMI, waist-to-height ratio and waist-to-hip ratio, each on a coloured range bar.">
+        <img loading="lazy" decoding="async" width="720" height="1606" src="{{ '/images/products/simple-body-log/simple-body-log-05-health-dark.jpeg' | relative_url }}" alt="Health screen in the dark theme with BMI, waist-to-height ratio and waist-to-hip ratio, each on a coloured range bar.">
         <figcaption>KNOW YOUR NUMBERS</figcaption>
       </figure>
       <figure class="card product-shot">
-        <img src="{{ '/images/products/simple-body-log/simple-body-log-07-female-light.jpeg' | relative_url }}" alt="Home screen in the light theme with the female body map and measurement cards around it.">
+        <img loading="lazy" decoding="async" width="720" height="1606" src="{{ '/images/products/simple-body-log/simple-body-log-07-female-light.jpeg' | relative_url }}" alt="Home screen in the light theme with the female body map and measurement cards around it.">
         <figcaption>MALE OR FEMALE BODY</figcaption>
       </figure>
     </div>

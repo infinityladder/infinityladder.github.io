@@ -4,15 +4,20 @@ layout: default
 <div class="container post-layout">
   <article class="post-article">
     <header class="post-hero">
-      <p class="eyebrow">Insight</p>
+      <p class="eyebrow">{{ page.category | default: "Insight" }}</p>
       <h1>{{ page.title }}</h1>
       <p class="post-meta">
         <span>{{ page.date | date: "%b %d, %Y" }}</span>
         {% if page.category %}
-        {% assign category_slug = page.category | slugify %}
-        <a class="category-link" href="{{ '/categories/' | append: category_slug | append: '/' | relative_url }}">
+        {% comment %}Link to the category page only if one exists, so a new category never produces a 404 link.{% endcomment %}
+        {% assign category_page = site.pages | where: "category", page.category | first %}
+        {% if category_page %}
+        <a class="category-link" href="{{ category_page.url | relative_url }}">
           {{ page.category }}
         </a>
+        {% else %}
+        <span class="category-pill">{{ page.category }}</span>
+        {% endif %}
         {% endif %}
         {% if page.tags %}
         <span class="post-tags">
@@ -27,7 +32,8 @@ layout: default
         <img
           {% if page.featured_image_fit %}class="image-fit-{{ page.featured_image_fit }}"{% endif %}
           src="{{ page.featured_image | relative_url }}"
-          alt="{{ page.featured_alt | default: page.title }}">
+          alt="{{ page.featured_alt | default: page.title }}"
+          fetchpriority="high">
         {% if page.featured_caption %}
         <p class="post-featured-caption">{{ page.featured_caption }}</p>
         {% endif %}
@@ -38,19 +44,62 @@ layout: default
     <div class="post-body">
       {{ content }}
     </div>
+
+    {% assign other_posts = site.posts | where_exp: "p", "p.url != page.url" %}
+    {% assign related_posts = "" | split: "" %}
+    {% if page.category and site.categories[page.category] %}
+    {% assign related_posts = site.categories[page.category] | where_exp: "p", "p.url != page.url" %}
+    {% endif %}
+    {% if related_posts.size > 0 %}
+    {% assign related_heading = "More in " | append: page.category %}
+    {% else %}
+    {% assign related_posts = other_posts %}
+    {% assign related_heading = "More from the blog" %}
+    {% endif %}
+    {% assign shown_urls = "" %}
+    {% if related_posts.size > 0 %}
+    <section class="aside-card post-related" aria-labelledby="related-heading">
+      <h2 id="related-heading">{{ related_heading }}</h2>
+      <div class="recent-posts">
+        {% for post in related_posts limit:3 %}
+        {% assign shown_urls = shown_urls | append: "|" | append: post.url | append: "|" %}
+        <a class="recent-card" href="{{ post.url | relative_url }}">
+          {% if post.featured_image %}
+          <img
+            {% if post.featured_image_fit %}class="image-fit-{{ post.featured_image_fit }}"{% endif %}
+            src="{{ post.featured_image | relative_url }}"
+            alt="{{ post.featured_alt | default: post.title }}"
+            loading="lazy" decoding="async">
+          {% endif %}
+          <div>
+            <p class="recent-title">{{ post.title }}</p>
+            <p class="recent-date">{{ post.date | date: "%b %d, %Y" }}</p>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
   </article>
 
   <aside class="post-aside">
     <div class="aside-card">
       <h2>Recent posts</h2>
       <div class="recent-posts">
-        {% for post in site.posts limit:3 %}
+        {% comment %}Skip posts already listed in the related block below the article.{% endcomment %}
+        {% assign aside_count = 0 %}
+        {% for post in other_posts %}
+        {% if aside_count >= 3 %}{% break %}{% endif %}
+        {% assign url_marker = "|" | append: post.url | append: "|" %}
+        {% if shown_urls contains url_marker %}{% continue %}{% endif %}
+        {% assign aside_count = aside_count | plus: 1 %}
         <a class="recent-card" href="{{ post.url | relative_url }}">
           {% if post.featured_image %}
           <img
             {% if post.featured_image_fit %}class="image-fit-{{ post.featured_image_fit }}"{% endif %}
             src="{{ post.featured_image | relative_url }}"
-            alt="{{ post.featured_alt | default: post.title }}">
+            alt="{{ post.featured_alt | default: post.title }}"
+            loading="lazy" decoding="async">
           {% endif %}
           <div>
             <p class="recent-title">{{ post.title }}</p>
@@ -62,3 +111,11 @@ layout: default
     </div>
   </aside>
 </div>
+
+<style>
+  .post-related { margin-top: 40px; }
+  .post-related h2 { font-size: 1.4rem; }
+  @media (min-width: 721px) {
+    .post-related .recent-posts { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  }
+</style>

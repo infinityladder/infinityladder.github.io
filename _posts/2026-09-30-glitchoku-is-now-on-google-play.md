@@ -27,16 +27,16 @@ The tagline says it plainly: **Sudoku that gets your heart pounding.**
 It works fully offline, and it has no ads and no sign-up.
 
 <div class="store-actions">
-  <img src="{{ '/images/products/glitchoku/glitchoku-app-icon-512.png' | relative_url }}" alt="Glitchoku app icon" style="width: 44px; height: 44px; border-radius: 10px; display: block;">
+  <img loading="lazy" decoding="async" src="{{ '/images/products/glitchoku/glitchoku-app-icon-512.png' | relative_url }}" alt="Glitchoku app icon" style="width: 44px; height: 44px; border-radius: 10px; display: block;">
   <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.glitchoku.app" target="_blank" rel="noopener">
-    <img src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
+    <img loading="lazy" decoding="async" src="{{ '/images/site/GetItOnGooglePlay_Badge_Web_color_English.png' | relative_url }}" alt="Get it on Google Play">
   </a>
 </div>
 
 ## Three ways to play
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-launch/glitchoku-home.jpeg' | relative_url }}" alt="Glitchoku home screen in dark mode. A difficulty selector runs across the top with Easy selected, then Medium, Hard and Expert. Below it are three mode cards: Glitchoku Overclock, 'One clock. Keep solving.'; Glitchoku Blitz, 'Fast moves. No mistakes.'; and Sudoku, 'No limit. No score.' A How to play card sits underneath.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-launch/glitchoku-home.jpeg' | relative_url }}" alt="Glitchoku home screen in dark mode. A difficulty selector runs across the top with Easy selected, then Medium, Hard and Expert. Below it are three mode cards: Glitchoku Overclock, 'One clock. Keep solving.'; Glitchoku Blitz, 'Fast moves. No mistakes.'; and Sudoku, 'No limit. No score.' A How to play card sits underneath.">
   <figcaption>Pick a difficulty, then pick your pressure.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ One clock covers the whole board, and it is already running when you start. Ever
 It turns sudoku into a question of pace: can you keep solving quickly enough to stay ahead of the clock?
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-launch/glitchoku-overclock.jpeg' | relative_url }}" alt="An Overclock run on Hard in the dark green theme. The header shows a score of 4500 with a +10s bonus, a streak of 45, and a T-minus clock at 14:44. Three hearts show the lives left. The board is nearly full, with the placed 7s highlighted.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-launch/glitchoku-overclock.jpeg' | relative_url }}" alt="An Overclock run on Hard in the dark green theme. The header shows a score of 4500 with a +10s bonus, a streak of 45, and a T-minus clock at 14:44. Three hearts show the lives left. The board is nearly full, with the placed 7s highlighted.">
   <figcaption>Overclock: every correct digit buys time back.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ In Blitz you get 30 seconds per move, and something is chasing you. Every mistak
 That makes a streak more than points. In Blitz, a streak is how much distance you have between you and the thing behind you.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-launch/glitchoku-blitz.jpeg' | relative_url }}" alt="A Blitz run on Hard. The header shows a score of 16710, a streak of 13 and 29 seconds left on the move timer. Beneath it, a red pixel-art pursuer trails an orange one on a track labelled 'Opening gap'. The top three rows of the board are filled in.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-launch/glitchoku-blitz.jpeg' | relative_url }}" alt="A Blitz run on Hard. The header shows a score of 16710, a streak of 13 and 29 seconds left on the move timer. Beneath it, a red pixel-art pursuer trails an orange one on a track labelled 'Opening gap'. The top three rows of the board are filled in.">
   <figcaption>Blitz: the pursuer closes in on every mistake.</figcaption>
 </figure>
 
@@ -69,7 +69,7 @@ Sometimes you just want the puzzle. Classic Sudoku has no time limit, no score a
 Our latest update (1.11.0) adds a small clock to this mode. It counts up, it stops when you pause, and it only reports: nothing counts down and nothing runs out. It just shows how a board is going against your best time while there is still time to push.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-launch/glitchoku-sudoku-notes.jpeg' | relative_url }}" alt="A classic Sudoku board on Medium in the light theme, with the time at 01:01. The top rows are solved, and several empty cells hold small purple pencil-mark candidates. Pencil, undo and erase buttons sit beside the number pad.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-launch/glitchoku-sudoku-notes.jpeg' | relative_url }}" alt="A classic Sudoku board on Medium in the light theme, with the time at 01:01. The top rows are solved, and several empty cells hold small purple pencil-mark candidates. Pencil, undo and erase buttons sit beside the number pad.">
   <figcaption>Classic Sudoku: pencil marks, deep undo, and no clock chasing you.</figcaption>
 </figure>
 
@@ -105,7 +105,7 @@ If "X-Wing" sounds like something from a space film, that's fine. **How to Play*
 The lessons are interactive. You solve each step yourself instead of scrolling through a wall of text. Once you have learned the techniques, you can solve any sudoku puzzle.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-launch/glitchoku-how-to-play.jpeg' | relative_url }}" alt="The How to Play screen, on the Techniques tab. A list groups techniques by tier: Easy, last candidate; Medium, last position; Hard, box and line, pairs, hidden pair, triples and X-Wing; Expert, Swordfish, XY-Wing and colouring. Below is a practice board with one highlighted empty cell and the prompt 'One empty cell. Which digit goes here?'">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-launch/glitchoku-how-to-play.jpeg' | relative_url }}" alt="The How to Play screen, on the Techniques tab. A list groups techniques by tier: Easy, last candidate; Medium, last position; Hard, box and line, pairs, hidden pair, triples and X-Wing; Expert, Swordfish, XY-Wing and colouring. Below is a practice board with one highlighted empty cell and the prompt 'One empty cell. Which digit goes here?'">
   <figcaption>How to Play teaches each technique on a real board.</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ The lessons are interactive. You solve each step yourself instead of scrolling t
 Glitchoku keeps track of your play. It saves your personal bests, a full set of Mission Records, and a move-by-move replay of every run. At the end of each run you get a report showing which cells you filled, your closest call, and whether you set a new record.
 
 <figure class="card product-shot post-shot">
-  <img src="{{ '/images/posts/glitchoku-launch/glitchoku-run-report.jpeg' | relative_url }}" alt="An Overclock run report on Hard. A grid map shows the cells the player filled, with the closest call marked in orange. Below it are the words New record, 301 seconds left at the clock's lowest point, a time of 00:45, a streak of 51, zero misses and a total score of 38711. Again, Grid, Replay and Home buttons run along the bottom.">
+  <img loading="lazy" decoding="async" src="{{ '/images/posts/glitchoku-launch/glitchoku-run-report.jpeg' | relative_url }}" alt="An Overclock run report on Hard. A grid map shows the cells the player filled, with the closest call marked in orange. Below it are the words New record, 301 seconds left at the clock's lowest point, a time of 00:45, a streak of 51, zero misses and a total score of 38711. Again, Grid, Replay and Home buttons run along the bottom.">
   <figcaption>The run report: your cells, your closest call, and a replay of the whole run.</figcaption>
 </figure>
 

@@ -14,6 +14,9 @@ layout: default
         <span>No posts yet</span>
         {% endif %}
       </p>
+      {% assign category_name = page.category | default: page.title %}
+      {% capture default_description %}Posts on {{ category_name }} from Infinity Ladder Technologies.{% endcapture %}
+      <p class="lead">{{ page.description | default: default_description }}</p>
     </header>
 
     <div class="post-body">
@@ -25,7 +28,11 @@ layout: default
             {% if post.featured_image %}
             <a class="post-card-image-link" href="{{ post.url | relative_url }}">
               <div class="post-card-image">
-                <img src="{{ post.featured_image | relative_url }}" alt="{{ post.featured_alt | default: post.title }}">
+                <img
+                  {% if post.featured_image_fit %}class="image-fit-{{ post.featured_image_fit }}"{% endif %}
+                  src="{{ post.featured_image | relative_url }}"
+                  alt="{{ post.featured_alt | default: post.title }}"
+                  {% unless forloop.first %}loading="lazy" {% endunless %}decoding="async">
               </div>
             </a>
             {% endif %}
@@ -63,7 +70,11 @@ layout: default
         {% for post in site.posts limit:3 %}
         <a class="recent-card" href="{{ post.url | relative_url }}">
           {% if post.featured_image %}
-          <img src="{{ post.featured_image | relative_url }}" alt="{{ post.featured_alt | default: post.title }}">
+          <img
+            {% if post.featured_image_fit %}class="image-fit-{{ post.featured_image_fit }}"{% endif %}
+            src="{{ post.featured_image | relative_url }}"
+            alt="{{ post.featured_alt | default: post.title }}"
+            loading="lazy" decoding="async">
           {% endif %}
           <div>
             <p class="recent-title">{{ post.title }}</p>

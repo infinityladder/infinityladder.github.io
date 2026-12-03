@@ -1,6 +1,44 @@
 <footer class="site-footer">
-  <div class="container footer-row">
-    <p>{{ site.title }}</p>
-    <p>Software development and consulting</p>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="footer-logo" href="{{ '/' | relative_url }}">
+        <img src="{{ '/images/site/logo/logo.png' | relative_url }}" alt="" width="40" height="36" loading="lazy">
+        <span>{{ site.title }}</span>
+      </a>
+      <p>{{ site.tagline }}, and the studio behind our own Android apps.</p>
+    </div>
+    <nav class="footer-col" aria-label="Services">
+      <h2 class="footer-heading">Services</h2>
+      <ul>
+        <li><a href="{{ '/services/ai-enablement/' | relative_url }}">AI Enablement</a></li>
+        <li><a href="{{ '/services/hris/' | relative_url }}">HRIS</a></li>
+        <li><a href="{{ '/services/data-architecture/' | relative_url }}">Data Architecture</a></li>
+        <li><a href="{{ '/services/reporting/' | relative_url }}">Reporting</a></li>
+        <li><a href="{{ '/services/software-development/' | relative_url }}">Software Development</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Products">
+      <h2 class="footer-heading">Products</h2>
+      <ul>
+        <li><a href="{{ '/products/complete-interval-timer/' | relative_url }}">Complete Interval Timer</a></li>
+        <li><a href="{{ '/products/complete-interval-timer/timers/' | relative_url }}">Free timer library</a></li>
+        <li><a href="{{ '/products/glitchoku/' | relative_url }}">Glitchoku</a></li>
+        <li><a href="{{ '/products/simple-body-log/' | relative_url }}">Simple Body Log</a></li>
+        <li><a href="{{ '/products/bilby/' | relative_url }}">Bilby</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-col" aria-label="Company">
+      <h2 class="footer-heading">Company</h2>
+      <ul>
+        <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li><a href="{{ '/posts/' | relative_url }}">Posts</a></li>
+        <li><a href="mailto:hello@infinityladdertechnologies.com">hello@<wbr>infinityladdertechnologies.com</a></li>
+        <li><a href="https://www.linkedin.com/company/infinity-ladder-technologies/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }} &middot; Sydney, Australia</p>
   </div>
 </footer>

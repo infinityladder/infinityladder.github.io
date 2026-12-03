@@ -262,3 +262,234 @@
 .timer-library .eyebrow a {
   color: inherit;
 }
+
+/* Static pages: category and timer pages written by scripts/generate-timer-pages.py,
+   and the crawlable category and popular lists on the main library page. */
+
+.tl-crumbs {
+  letter-spacing: 0.12em;
+  line-height: 1.8;
+}
+
+.tl-crumbs .text-link {
+  display: inline;
+  font-weight: 500;
+}
+
+.tl-section {
+  margin: 32px 0;
+}
+
+.tl-section > h2,
+.tl-intro h2,
+.tl-two h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.tl-section h3 {
+  font-size: 1.2rem;
+  margin: 24px 0 10px;
+}
+
+.card.tl-intro,
+.tl-two .card {
+  min-height: 0;
+}
+
+.tl-intro p,
+.tl-intro ul,
+.tl-two p {
+  color: var(--muted);
+  line-height: 1.65;
+  max-width: 800px;
+  margin-bottom: 12px;
+}
+
+.tl-intro ul {
+  padding-left: 1.3em;
+}
+
+.tl-intro li {
+  margin-bottom: 6px;
+}
+
+.tl-intro h2 + p,
+.tl-intro p + h2,
+.tl-intro ul + h2 {
+  margin-top: 16px;
+}
+
+.tl-static .tl-meta {
+  margin-top: 2px;
+}
+
+.tl-card h3 a,
+.tl-section h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tl-card h3 a:hover,
+.tl-section h3 a:hover {
+  color: var(--accent-strong);
+  text-decoration: underline;
+}
+
+a.tl-cat {
+  display: block;
+  text-decoration: none;
+}
+
+.tl-collections .tl-cat span {
+  display: block;
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
+.tl-jump {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+.tl-jump a,
+.tl-table a,
+.tl-linklist a,
+.tl-two a {
+  color: var(--accent-strong);
+}
+
+.tl-count-inline {
+  font-family: inherit;
+  font-size: 0.8rem;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  vertical-align: middle;
+}
+
+.tl-table-wrap {
+  overflow-x: auto;
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.card .tl-table-wrap {
+  box-shadow: none;
+  border: 1px solid var(--line);
+}
+
+.tl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.tl-table th,
+.tl-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tl-table thead th {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.tl-table tbody th {
+  font-weight: 600;
+}
+
+.tl-table td {
+  color: var(--muted);
+}
+
+.tl-table tbody tr:last-child th,
+.tl-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tl-breakdown td:first-child {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tl-total th,
+.tl-total td {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tl-dl {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.tl-muted {
+  color: var(--muted);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.tl-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.tl-linklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  columns: 2 260px;
+  column-gap: 24px;
+}
+
+.tl-linklist li {
+  break-inside: avoid;
+  padding: 4px 0;
+  line-height: 1.4;
+}
+
+.tl-linklist span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.tl-popular-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 8px 24px;
+}
+
+.tl-popular-grid h3 {
+  margin: 12px 0 6px;
+  font-size: 1.1rem;
+}
+
+.tl-popular-grid .tl-linklist {
+  columns: 1;
+}
+
+.tl-section .text-link + .text-link {
+  margin-left: 16px;
+}
+
+@media (max-width: 720px) {
+  .tl-table {
+    font-size: 0.86rem;
+  }
+
+  .tl-table th,
+  .tl-table td {
+    padding: 8px;
+  }
+}

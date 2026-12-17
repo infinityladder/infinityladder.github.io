@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.glitchoku.app",
@@ -10,12 +12,26 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.glitchoku.app.dev",
       "sha256_cert_fingerprints": [
         "BA:DA:B8:9E:D6:58:A5:76:09:07:16:29:07:2C:B4:17:FC:DE:75:92:39:A1:A0:7B:01:9D:7A:56:78:30:0F:90"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.infinityladder.serendel",
+      "sha256_cert_fingerprints": [
+        "29:30:76:D6:B5:E5:99:4C:79:FD:29:D7:8D:82:18:F0:E6:E7:29:1E:F6:40:B9:3A:C1:29:D0:17:CA:25:BB:6E"
       ]
     }
   }

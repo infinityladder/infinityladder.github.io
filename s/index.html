@@ -1,0 +1,58 @@
+---
+layout: default
+title: Join a Trial of Serendel
+description: A friend has invited you to play The Trial of Serendel with them online.
+permalink: /s/
+sitemap: false
+---
+{% comment %}
+  Where a Serendel invite link lands when the game does not open it (D128 in the game's
+  docs/DECISIONS.md). Links look like /s/?c=CODE, CODE being six letters and digits.
+
+  On a phone with the game installed, Android opens the game straight away (verified through
+  /.well-known/assetlinks.json), so this page is only seen without the game, or inside an
+  in-app browser that does not hand links to apps. "Open the game" uses the game's own
+  serendel://join link, which works without that verification.
+{% endcomment %}
+<style>
+  #open-game[hidden], #join-card[hidden] { display: none; }
+  .join-code { font-size: 2.2rem; letter-spacing: 0.25em; font-weight: 700; margin: 0.4rem 0; }
+</style>
+<div class="container">
+  <section class="hero compact-hero">
+    <p class="eyebrow">The Trial of Serendel</p>
+    <h1>You're invited to a Trial</h1>
+    <p class="lead">
+      A friend is hosting a game of The Trial of Serendel and saved you a seat. Open the game to
+      join their table.
+    </p>
+
+    <div class="card feature-card" id="join-card" hidden>
+      <p>Game code</p>
+      <p class="join-code" id="join-code"></p>
+      <p>If the game doesn't open, start it, tap Play with friends, then Join online, and type this code.</p>
+    </div>
+
+    <div class="store-actions">
+      <a class="button" id="open-game" href="#" hidden>Open the game</a>
+    </div>
+    <p>
+      Don't have the game yet? It isn't on Google Play yet: ask the friend who sent you this link.
+    </p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var code = (params.get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (code.length !== 6) return;
+  document.getElementById("join-code").textContent = code.slice(0, 3) + " " + code.slice(3);
+  document.getElementById("join-card").hidden = false;
+  var open = document.getElementById("open-game");
+  open.href = /Android/i.test(navigator.userAgent)
+    ? "intent://join?c=" + code + "#Intent;scheme=serendel;package=com.infinityladder.serendel;end"
+    : "serendel://join?c=" + code;
+  open.hidden = false;
+})();
+</script>

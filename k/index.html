@@ -1,0 +1,61 @@
+---
+layout: default
+title: Join a game of One of a Kind
+description: A friend has invited you to play One of a Kind with them online. Get rid of your cards first.
+permalink: /k/
+sitemap: false
+image:
+  path: /images/products/one-of-a-kind/one-of-a-kind-share.jpg
+  alt: One of a Kind. You're invited to a game. Beside the name, a queen, a king, an ace and a joker.
+---
+{% comment %}
+  Where a One of a Kind invite link lands when the game does not open it (G6 in the game's
+  docs/DECISIONS.md). Links look like /k/?c=CODE, CODE being six letters and digits.
+
+  On a phone with the game installed, Android opens the game straight away (verified through
+  /.well-known/assetlinks.json), so this page is only seen without the game, or inside an
+  in-app browser that does not hand links to apps. "Open the game" uses the game's own
+  acetax://join link (the game's first name), which works without that verification.
+{% endcomment %}
+<style>
+  #open-game[hidden], #join-card[hidden] { display: none; }
+  .join-code { font-size: 2.2rem; letter-spacing: 0.25em; font-weight: 700; margin: 0.4rem 0; }
+</style>
+<div class="container">
+  <section class="hero compact-hero">
+    <p class="eyebrow">One of a Kind</p>
+    <h1>You're invited to a game</h1>
+    <p class="lead">
+      A friend has a table open in One of a Kind, the card game where you get rid of your cards
+      first. Open the game to join them.
+    </p>
+
+    <div class="card feature-card" id="join-card" hidden>
+      <p>Table code</p>
+      <p class="join-code" id="join-code"></p>
+      <p>If the game doesn't open, start it, tap Friends, then Join with a code, and type this code.</p>
+    </div>
+
+    <div class="store-actions">
+      <a class="button" id="open-game" href="#" hidden>Open the game</a>
+    </div>
+    <p>
+      Don't have the game yet? It isn't on Google Play yet: ask the friend who sent you this link.
+    </p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var code = (params.get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (code.length !== 6) return;
+  document.getElementById("join-code").textContent = code.slice(0, 3) + " " + code.slice(3);
+  document.getElementById("join-card").hidden = false;
+  var open = document.getElementById("open-game");
+  open.href = /Android/i.test(navigator.userAgent)
+    ? "intent://join?c=" + code + "#Intent;scheme=acetax;package=com.infinityladder.acetax;end"
+    : "acetax://join?c=" + code;
+  open.hidden = false;
+})();
+</script>

@@ -2,7 +2,7 @@
 layout: default
 title: Join a game of Ditch or Duck
 description: A friend has invited you to play Ditch or Duck with them online. Ditch all your cards first.
-permalink: /app/k/
+permalink: /app/ditchorduck/
 sitemap: false
 image:
   path: /images/products/ditch-or-duck/ditch-or-duck-share.jpg
@@ -10,7 +10,7 @@ image:
 ---
 {% comment %}
   Where a Ditch or Duck invite link lands when the game does not open it (G6 in the game's
-  docs/DECISIONS.md). Links look like /app/k/?c=CODE, CODE being six letters and digits.
+  docs/DECISIONS.md). Links look like /app/ditchorduck/?c=CODE, CODE being six letters and digits.
 
   On a phone with the game installed, Android opens the game straight away (verified through
   /.well-known/assetlinks.json), so this page is only seen without the game, or inside an
@@ -54,7 +54,7 @@ image:
   document.getElementById("join-card").hidden = false;
   var open = document.getElementById("open-game");
   open.href = /Android/i.test(navigator.userAgent)
-    ? "intent://join?c=" + code + "#Intent;scheme=acetax;package=com.infinityladder.k;end"
+    ? "intent://join?c=" + code + "#Intent;scheme=acetax;package=com.infinityladder.ditchorduck;end"
     : "acetax://join?c=" + code;
   open.hidden = false;
 })();

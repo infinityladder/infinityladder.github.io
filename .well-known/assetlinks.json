@@ -41,7 +41,7 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.infinityladder.acetax",
+      "package_name": "com.infinityladder.k",
       "sha256_cert_fingerprints": [
         "29:30:76:D6:B5:E5:99:4C:79:FD:29:D7:8D:82:18:F0:E6:E7:29:1E:F6:40:B9:3A:C1:29:D0:17:CA:25:BB:6E"
       ]

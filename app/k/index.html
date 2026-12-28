@@ -1,15 +1,15 @@
 ---
 layout: default
-title: Join a game of One of a Kind
-description: A friend has invited you to play One of a Kind with them online. Get rid of your cards first.
+title: Join a game of Ditch or Duck
+description: A friend has invited you to play Ditch or Duck with them online. Ditch all your cards first.
 permalink: /app/k/
 sitemap: false
 image:
-  path: /images/products/one-of-a-kind/one-of-a-kind-share.jpg
-  alt: One of a Kind. You're invited to a game. Beside the name, a queen, a king, an ace and a joker.
+  path: /images/products/ditch-or-duck/ditch-or-duck-share.jpg
+  alt: Ditch or Duck. You're invited! Beside the name, a duck throws you a two of hearts.
 ---
 {% comment %}
-  Where a One of a Kind invite link lands when the game does not open it (G6 in the game's
+  Where a Ditch or Duck invite link lands when the game does not open it (G6 in the game's
   docs/DECISIONS.md). Links look like /app/k/?c=CODE, CODE being six letters and digits.
 
   On a phone with the game installed, Android opens the game straight away (verified through
@@ -23,11 +23,11 @@ image:
 </style>
 <div class="container">
   <section class="hero compact-hero">
-    <p class="eyebrow">One of a Kind</p>
+    <p class="eyebrow">Ditch or Duck</p>
     <h1>You're invited to a game</h1>
     <p class="lead">
-      A friend has a table open in One of a Kind, the card game where you get rid of your cards
-      first. Open the game to join them.
+      A friend has a table open in Ditch or Duck, the card game where you ditch all your
+      cards first. Open the game to join them.
     </p>
 
     <div class="card feature-card" id="join-card" hidden>
@@ -54,7 +54,7 @@ image:
   document.getElementById("join-card").hidden = false;
   var open = document.getElementById("open-game");
   open.href = /Android/i.test(navigator.userAgent)
-    ? "intent://join?c=" + code + "#Intent;scheme=acetax;package=com.infinityladder.acetax;end"
+    ? "intent://join?c=" + code + "#Intent;scheme=acetax;package=com.infinityladder.k;end"
     : "acetax://join?c=" + code;
   open.hidden = false;
 })();

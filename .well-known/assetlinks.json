@@ -43,7 +43,8 @@
       "namespace": "android_app",
       "package_name": "com.infinityladder.ditchorduck",
       "sha256_cert_fingerprints": [
-        "29:30:76:D6:B5:E5:99:4C:79:FD:29:D7:8D:82:18:F0:E6:E7:29:1E:F6:40:B9:3A:C1:29:D0:17:CA:25:BB:6E"
+        "29:30:76:D6:B5:E5:99:4C:79:FD:29:D7:8D:82:18:F0:E6:E7:29:1E:F6:40:B9:3A:C1:29:D0:17:CA:25:BB:6E",
+        "DD:FA:D2:2A:CE:48:B9:AD:CF:3D:1C:3E:5A:19:63:60:07:6C:0C:EB:A6:CA:7F:07:8B:F0:DF:26:5C:89:05:74"
       ]
     }
   }

@@ -31,7 +31,8 @@
       "namespace": "android_app",
       "package_name": "com.infinityladder.serendel",
       "sha256_cert_fingerprints": [
-        "29:30:76:D6:B5:E5:99:4C:79:FD:29:D7:8D:82:18:F0:E6:E7:29:1E:F6:40:B9:3A:C1:29:D0:17:CA:25:BB:6E"
+        "29:30:76:D6:B5:E5:99:4C:79:FD:29:D7:8D:82:18:F0:E6:E7:29:1E:F6:40:B9:3A:C1:29:D0:17:CA:25:BB:6E",
+        "50:4D:5B:4A:53:F6:E1:30:54:B7:B6:C5:C1:C0:28:7F:2E:98:0D:4F:69:23:72:E8:2D:CB:41:63:A6:51:CB:B5"
       ]
     }
   },
